@@ -1,0 +1,166 @@
+{
+    "metadata": {
+        "timestamp_utc": "2026-07-21T16:31:09.468594",
+        "sensitivity": "HIGH"
+    },
+    "inspection_summary": {
+        "status": "FAIL",
+        "processing_time_ms": 204.28219996392727
+    },
+    "detection_summary": {
+        "raw_components": 43,
+        "after_morphology": 13,
+        "accepted_defect_count": 9,
+        "rejected_component_count": 4
+    },
+    "accepted_defects": [
+        {
+            "id": 1,
+            "area": 681,
+            "centroid": [
+                335,
+                173
+            ],
+            "bounding_box": {
+                "x": 315,
+                "y": 157,
+                "width": 38,
+                "height": 36
+            }
+        },
+        {
+            "id": 2,
+            "area": 49,
+            "centroid": [
+                309,
+                178
+            ],
+            "bounding_box": {
+                "x": 306,
+                "y": 170,
+                "width": 7,
+                "height": 17
+            }
+        },
+        {
+            "id": 3,
+            "area": 47,
+            "centroid": [
+                379,
+                213
+            ],
+            "bounding_box": {
+                "x": 376,
+                "y": 210,
+                "width": 9,
+                "height": 9
+            }
+        },
+        {
+            "id": 4,
+            "area": 37,
+            "centroid": [
+                396,
+                231
+            ],
+            "bounding_box": {
+                "x": 393,
+                "y": 228,
+                "width": 8,
+                "height": 8
+            }
+        },
+        {
+            "id": 5,
+            "area": 25,
+            "centroid": [
+                407,
+                327
+            ],
+            "bounding_box": {
+                "x": 406,
+                "y": 324,
+                "width": 5,
+                "height": 7
+            }
+        },
+        {
+            "id": 6,
+            "area": 21,
+            "centroid": [
+                647,
+                513
+            ],
+            "bounding_box": {
+                "x": 645,
+                "y": 510,
+                "width": 5,
+                "height": 8
+            }
+        },
+        {
+            "id": 7,
+            "area": 23,
+            "centroid": [
+                640,
+                519
+            ],
+            "bounding_box": {
+                "x": 636,
+                "y": 517,
+                "width": 9,
+                "height": 6
+            }
+        },
+        {
+            "id": 8,
+            "area": 437,
+            "centroid": [
+                633,
+                537
+            ],
+            "bounding_box": {
+                "x": 620,
+                "y": 522,
+                "width": 26,
+                "height": 31
+            }
+        },
+        {
+            "id": 9,
+            "area": 1090,
+            "centroid": [
+                192,
+                574
+            ],
+            "bounding_box": {
+                "x": 171,
+                "y": 554,
+                "width": 44,
+                "height": 43
+            }
+        }
+    ],
+    "rejected_components": [
+        {
+            "id": 3,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 4,
+            "area": 18,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 5,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 6,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+==================================================
+               VisionInspect Report               
+==================================================
+
+Inspection Result-----
+Status                 : FAIL
+Sensitivity            : HIGH
+Processing Time        : 329.18 ms
+ROI Coverage           : 76.64% of total area
+Pixels Ignored         : 264032 (due to warp)
+
+Detection Summary-----
+Raw Components         : 9170
+After ROI Mask         : 9169
+After Morphology       : 625
+Final Accepted Defects : 12
+Rejected Components    : 613
+
+Accepted Defects------
+  #1   | Area: 22   px | Centroid: (878, 148)
+  #2   | Area: 781  px | Centroid: (1060, 267)
+  #3   | Area: 20   px | Centroid: (391, 319)
+  #4   | Area: 714  px | Centroid: (877, 364)
+  #5   | Area: 48   px | Centroid: (858, 357)
+  #6   | Area: 27   px | Centroid: (720, 434)
+  #7   | Area: 25   px | Centroid: (591, 593)
+  #8   | Area: 23   px | Centroid: (117, 850)
+  #9   | Area: 22   px | Centroid: (179, 860)
+  #10  | Area: 30   px | Centroid: (126, 870)
+  #11  | Area: 21   px | Centroid: (142, 882)
+  #12  | Area: 21   px | Centroid: (257, 902)
+
+Rejected Components (Examples)
+  - ID 1    | Area: 8    px | Reason: Below minimum defect area
+  - ID 2    | Area: 10   px | Reason: Below minimum defect area
+  - ID 3    | Area: 8    px | Reason: Below minimum defect area
+  - ID 4    | Area: 5    px | Reason: Below minimum defect area
+  - ID 5    | Area: 5    px | Reason: Below minimum defect area
+  ... and 608 more.
+
+==================================================

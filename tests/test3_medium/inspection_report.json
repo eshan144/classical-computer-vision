@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "timestamp_utc": "2026-07-21T17:05:56.449018",
+        "sensitivity": "MEDIUM"
+    },
+    "inspection_summary": {
+        "status": "FAIL",
+        "processing_time_ms": 286.7959000868723,
+        "roi_coverage_percent": 76.64260438782732,
+        "pixels_ignored_by_warp": 264032
+    },
+    "detection_summary": {
+        "raw_components": 9170,
+        "after_roi_mask": 9169,
+        "after_morphology": 2,
+        "accepted_defect_count": 2,
+        "rejected_component_count": 0
+    },
+    "accepted_defects": [
+        {
+            "id": 1,
+            "area": 465,
+            "centroid": [
+                1057,
+                262
+            ],
+            "bounding_box": {
+                "x": 1048,
+                "y": 247,
+                "width": 20,
+                "height": 32
+            }
+        },
+        {
+            "id": 2,
+            "area": 423,
+            "centroid": [
+                874,
+                359
+            ],
+            "bounding_box": {
+                "x": 866,
+                "y": 344,
+                "width": 18,
+                "height": 31
+            }
+        }
+    ],
+    "rejected_components": []
+}

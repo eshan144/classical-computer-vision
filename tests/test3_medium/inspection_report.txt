@@ -1,0 +1,23 @@
+==================================================
+               VisionInspect Report               
+==================================================
+
+Inspection Result-----
+Status                 : FAIL
+Sensitivity            : MEDIUM
+Processing Time        : 286.80 ms
+ROI Coverage           : 76.64% of total area
+Pixels Ignored         : 264032 (due to warp)
+
+Detection Summary-----
+Raw Components         : 9170
+After ROI Mask         : 9169
+After Morphology       : 2
+Final Accepted Defects : 2
+Rejected Components    : 0
+
+Accepted Defects------
+  #1   | Area: 465  px | Centroid: (1057, 262)
+  #2   | Area: 423  px | Centroid: (874, 359)
+
+==================================================

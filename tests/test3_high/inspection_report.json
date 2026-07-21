@@ -1,0 +1,3256 @@
+{
+    "metadata": {
+        "timestamp_utc": "2026-07-21T17:06:38.382003",
+        "sensitivity": "HIGH"
+    },
+    "inspection_summary": {
+        "status": "FAIL",
+        "processing_time_ms": 329.1760999709368,
+        "roi_coverage_percent": 76.64260438782732,
+        "pixels_ignored_by_warp": 264032
+    },
+    "detection_summary": {
+        "raw_components": 9170,
+        "after_roi_mask": 9169,
+        "after_morphology": 625,
+        "accepted_defect_count": 12,
+        "rejected_component_count": 613
+    },
+    "accepted_defects": [
+        {
+            "id": 1,
+            "area": 22,
+            "centroid": [
+                878,
+                148
+            ],
+            "bounding_box": {
+                "x": 876,
+                "y": 146,
+                "width": 6,
+                "height": 7
+            }
+        },
+        {
+            "id": 2,
+            "area": 781,
+            "centroid": [
+                1060,
+                267
+            ],
+            "bounding_box": {
+                "x": 1044,
+                "y": 246,
+                "width": 38,
+                "height": 41
+            }
+        },
+        {
+            "id": 3,
+            "area": 20,
+            "centroid": [
+                391,
+                319
+            ],
+            "bounding_box": {
+                "x": 389,
+                "y": 317,
+                "width": 7,
+                "height": 8
+            }
+        },
+        {
+            "id": 4,
+            "area": 714,
+            "centroid": [
+                877,
+                364
+            ],
+            "bounding_box": {
+                "x": 861,
+                "y": 344,
+                "width": 37,
+                "height": 39
+            }
+        },
+        {
+            "id": 5,
+            "area": 48,
+            "centroid": [
+                858,
+                357
+            ],
+            "bounding_box": {
+                "x": 855,
+                "y": 354,
+                "width": 8,
+                "height": 8
+            }
+        },
+        {
+            "id": 6,
+            "area": 27,
+            "centroid": [
+                720,
+                434
+            ],
+            "bounding_box": {
+                "x": 717,
+                "y": 431,
+                "width": 8,
+                "height": 8
+            }
+        },
+        {
+            "id": 7,
+            "area": 25,
+            "centroid": [
+                591,
+                593
+            ],
+            "bounding_box": {
+                "x": 588,
+                "y": 590,
+                "width": 8,
+                "height": 8
+            }
+        },
+        {
+            "id": 8,
+            "area": 23,
+            "centroid": [
+                117,
+                850
+            ],
+            "bounding_box": {
+                "x": 113,
+                "y": 848,
+                "width": 8,
+                "height": 6
+            }
+        },
+        {
+            "id": 9,
+            "area": 22,
+            "centroid": [
+                179,
+                860
+            ],
+            "bounding_box": {
+                "x": 176,
+                "y": 858,
+                "width": 7,
+                "height": 7
+            }
+        },
+        {
+            "id": 10,
+            "area": 30,
+            "centroid": [
+                126,
+                870
+            ],
+            "bounding_box": {
+                "x": 122,
+                "y": 868,
+                "width": 9,
+                "height": 5
+            }
+        },
+        {
+            "id": 11,
+            "area": 21,
+            "centroid": [
+                142,
+                882
+            ],
+            "bounding_box": {
+                "x": 140,
+                "y": 880,
+                "width": 8,
+                "height": 6
+            }
+        },
+        {
+            "id": 12,
+            "area": 21,
+            "centroid": [
+                257,
+                902
+            ],
+            "bounding_box": {
+                "x": 255,
+                "y": 899,
+                "width": 6,
+                "height": 7
+            }
+        }
+    ],
+    "rejected_components": [
+        {
+            "id": 1,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 2,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 3,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 4,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 5,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 6,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 7,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 8,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 9,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 10,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 11,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 12,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 13,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 14,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 15,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 16,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 17,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 18,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 19,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 20,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 21,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 22,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 23,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 24,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 25,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 26,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 27,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 28,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 29,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 30,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 31,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 32,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 33,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 34,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 35,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 36,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 37,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 38,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 39,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 40,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 41,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 42,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 43,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 44,
+            "area": 19,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 45,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 46,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 47,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 48,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 49,
+            "area": 17,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 50,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 51,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 52,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 53,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 54,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 55,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 56,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 57,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 58,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 59,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 60,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 61,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 62,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 63,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 64,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 65,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 66,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 67,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 68,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 69,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 70,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 71,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 72,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 73,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 74,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 75,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 76,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 77,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 78,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 79,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 80,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 81,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 82,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 83,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 85,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 86,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 87,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 88,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 89,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 90,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 91,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 92,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 93,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 94,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 95,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 96,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 97,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 98,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 99,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 100,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 101,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 102,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 103,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 104,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 105,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 106,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 107,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 108,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 109,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 110,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 111,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 112,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 113,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 114,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 115,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 116,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 117,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 118,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 119,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 120,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 121,
+            "area": 18,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 122,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 123,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 124,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 125,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 126,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 127,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 128,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 129,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 130,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 131,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 132,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 133,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 134,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 135,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 136,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 137,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 138,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 139,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 140,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 141,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 142,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 143,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 144,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 145,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 146,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 147,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 148,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 149,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 150,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 151,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 152,
+            "area": 15,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 153,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 154,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 155,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 156,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 157,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 158,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 159,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 160,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 161,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 162,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 163,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 164,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 165,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 166,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 167,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 168,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 169,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 170,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 171,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 172,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 173,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 174,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 175,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 176,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 177,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 178,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 179,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 180,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 181,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 182,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 183,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 184,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 185,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 186,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 187,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 188,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 189,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 190,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 191,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 192,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 193,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 194,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 195,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 196,
+            "area": 18,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 197,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 198,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 199,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 200,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 201,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 202,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 203,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 204,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 205,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 206,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 207,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 208,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 209,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 211,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 212,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 213,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 214,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 215,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 216,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 217,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 218,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 219,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 220,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 221,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 222,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 223,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 224,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 225,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 226,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 227,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 228,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 229,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 230,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 231,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 232,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 233,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 234,
+            "area": 18,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 235,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 236,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 237,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 238,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 239,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 240,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 241,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 242,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 243,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 244,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 245,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 246,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 247,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 248,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 249,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 250,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 251,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 252,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 253,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 254,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 255,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 256,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 257,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 258,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 259,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 260,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 261,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 262,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 263,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 264,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 265,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 266,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 267,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 268,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 269,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 270,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 272,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 273,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 274,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 275,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 276,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 277,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 278,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 279,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 280,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 281,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 282,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 283,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 284,
+            "area": 15,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 285,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 286,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 287,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 288,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 289,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 290,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 291,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 293,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 294,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 295,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 296,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 297,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 299,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 300,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 301,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 302,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 303,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 304,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 305,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 306,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 307,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 308,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 309,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 310,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 311,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 312,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 313,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 314,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 315,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 316,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 317,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 318,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 319,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 320,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 321,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 322,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 323,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 324,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 325,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 326,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 327,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 328,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 329,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 330,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 331,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 332,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 333,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 334,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 335,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 336,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 337,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 338,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 339,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 340,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 341,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 342,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 343,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 344,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 345,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 346,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 347,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 348,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 349,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 350,
+            "area": 16,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 351,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 352,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 353,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 354,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 355,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 357,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 358,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 359,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 360,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 361,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 362,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 363,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 364,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 365,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 366,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 367,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 368,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 369,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 370,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 371,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 372,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 373,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 374,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 375,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 376,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 377,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 378,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 379,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 380,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 381,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 382,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 383,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 384,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 385,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 386,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 387,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 388,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 389,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 390,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 391,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 392,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 393,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 394,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 395,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 396,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 397,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 398,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 399,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 400,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 401,
+            "area": 13,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 402,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 403,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 404,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 405,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 406,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 407,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 408,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 409,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 410,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 411,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 412,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 413,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 414,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 415,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 416,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 417,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 418,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 419,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 420,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 421,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 422,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 423,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 424,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 425,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 426,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 427,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 428,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 429,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 430,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 431,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 432,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 433,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 434,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 435,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 436,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 437,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 438,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 439,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 440,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 441,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 442,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 443,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 444,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 445,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 446,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 447,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 448,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 449,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 450,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 451,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 452,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 454,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 455,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 456,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 457,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 458,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 459,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 460,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 461,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 462,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 463,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 464,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 465,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 466,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 467,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 468,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 469,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 470,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 471,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 472,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 473,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 474,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 475,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 476,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 477,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 478,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 479,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 480,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 481,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 482,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 483,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 484,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 485,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 486,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 487,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 488,
+            "area": 18,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 489,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 490,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 491,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 492,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 493,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 494,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 495,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 496,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 497,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 498,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 499,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 500,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 501,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 502,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 503,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 504,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 505,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 506,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 507,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 508,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 509,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 510,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 511,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 512,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 513,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 514,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 515,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 516,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 517,
+            "area": 13,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 518,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 519,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 520,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 521,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 522,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 523,
+            "area": 16,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 524,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 525,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 526,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 527,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 528,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 529,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 530,
+            "area": 17,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 531,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 532,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 533,
+            "area": 19,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 534,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 535,
+            "area": 19,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 536,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 537,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 538,
+            "area": 13,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 539,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 540,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 541,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 542,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 543,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 544,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 545,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 546,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 547,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 548,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 549,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 550,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 551,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 552,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 553,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 554,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 555,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 556,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 557,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 558,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 559,
+            "area": 16,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 560,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 561,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 562,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 563,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 564,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 565,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 566,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 567,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 568,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 569,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 570,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 571,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 572,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 573,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 574,
+            "area": 15,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 575,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 577,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 578,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 579,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 580,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 581,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 582,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 583,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 584,
+            "area": 13,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 585,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 587,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 588,
+            "area": 14,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 589,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 590,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 592,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 593,
+            "area": 19,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 594,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 595,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 596,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 597,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 598,
+            "area": 12,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 599,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 600,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 602,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 603,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 604,
+            "area": 10,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 605,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 606,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 607,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 608,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 609,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 610,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 611,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 612,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 613,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 614,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 615,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 617,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 618,
+            "area": 11,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 619,
+            "area": 9,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 620,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 621,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 622,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 623,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 624,
+            "area": 8,
+            "reason": "Below minimum defect area"
+        },
+        {
+            "id": 625,
+            "area": 5,
+            "reason": "Below minimum defect area"
+        }
+    ]
+}

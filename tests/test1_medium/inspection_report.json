@@ -1,0 +1,61 @@
+{
+    "metadata": {
+        "timestamp_utc": "2026-07-21T16:39:56.318485",
+        "sensitivity": "MEDIUM"
+    },
+    "inspection_summary": {
+        "status": "FAIL",
+        "processing_time_ms": 254.8155999975279
+    },
+    "detection_summary": {
+        "raw_components": 43,
+        "after_morphology": 3,
+        "accepted_defect_count": 3,
+        "rejected_component_count": 0
+    },
+    "accepted_defects": [
+        {
+            "id": 1,
+            "area": 456,
+            "centroid": [
+                337,
+                173
+            ],
+            "bounding_box": {
+                "x": 320,
+                "y": 161,
+                "width": 32,
+                "height": 29
+            }
+        },
+        {
+            "id": 2,
+            "area": 427,
+            "centroid": [
+                633,
+                537
+            ],
+            "bounding_box": {
+                "x": 621,
+                "y": 523,
+                "width": 25,
+                "height": 30
+            }
+        },
+        {
+            "id": 3,
+            "area": 1083,
+            "centroid": [
+                192,
+                574
+            ],
+            "bounding_box": {
+                "x": 171,
+                "y": 554,
+                "width": 43,
+                "height": 43
+            }
+        }
+    ],
+    "rejected_components": []
+}

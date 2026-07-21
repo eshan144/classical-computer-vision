@@ -1,0 +1,67 @@
+{
+    "metadata": {
+        "timestamp_utc": "2026-07-21T16:50:47.492997",
+        "sensitivity": "MEDIUM"
+    },
+    "inspection_summary": {
+        "status": "FAIL",
+        "processing_time_ms": 221.28229995723814
+    },
+    "detection_summary": {
+        "raw_components": 26,
+        "after_morphology": 4,
+        "accepted_defect_count": 3,
+        "rejected_component_count": 1
+    },
+    "accepted_defects": [
+        {
+            "id": 1,
+            "area": 418,
+            "centroid": [
+                838,
+                340
+            ],
+            "bounding_box": {
+                "x": 825,
+                "y": 328,
+                "width": 25,
+                "height": 26
+            }
+        },
+        {
+            "id": 2,
+            "area": 728,
+            "centroid": [
+                915,
+                526
+            ],
+            "bounding_box": {
+                "x": 897,
+                "y": 508,
+                "width": 35,
+                "height": 38
+            }
+        },
+        {
+            "id": 3,
+            "area": 1047,
+            "centroid": [
+                456,
+                840
+            ],
+            "bounding_box": {
+                "x": 436,
+                "y": 820,
+                "width": 42,
+                "height": 41
+            }
+        }
+    ],
+    "rejected_components": [
+        {
+            "id": 3,
+            "area": 48,
+            "reason": "Below minimum defect area"
+        }
+    ]
+}
