@@ -1,9 +1,9 @@
 
-# VisionInspect
+# ReVision
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A modular, classical computer-vision toolkit for automated visual inspection and defect detection. VisionInspect provides a complete, end-to-end pipeline to compare a reference image against a test image, identify differences, and generate professional, explainable reports.
+A modular, classical computer-vision toolkit for automated visual inspection and defect detection. ReVision provides a complete, end-to-end pipeline to compare a reference image against a test image, identify differences, and generate professional, explainable reports.
 
 <p align="center">
   <img src="output/final_detection.png" width="800" alt="Final Detection Result">
@@ -47,7 +47,6 @@ A modular, classical computer-vision toolkit for automated visual inspection and
 │   ├── ...
 │   └── types.py
 ├── tests/               # Test suite
-│   └── test_pipeline.py
 ├── main.py              # Main executable script
 ├── requirements.txt
 └── README.md
@@ -57,8 +56,8 @@ A modular, classical computer-vision toolkit for automated visual inspection and
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/VisionInspect.git
-cd VisionInspect
+git clone https://github.com/your-username/ReVision.git
+cd ReVision
 
 # 2. (Optional) Create and activate a virtual environment
 python -m venv venv
