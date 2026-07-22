@@ -83,7 +83,7 @@ All results, including the final annotated image, pipeline overview, and detaile
 
 ## Known Limitations
 
-This project is an educational demonstration and has several limitations compared to a production-grade Automated Optical Inspection (AOI) system. Please see the full `PROJECT_REPORT.md` for a detailed discussion.
+This project is an educational demonstration and has several limitations compared to a production-grade Automated Optical Inspection (AOI) system.
 
 ## License
 
