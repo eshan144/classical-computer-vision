@@ -1,8 +1,6 @@
 
 # ReVision
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 A modular, classical computer-vision toolkit for automated visual inspection and defect detection. ReVision provides a complete, end-to-end pipeline to compare a reference image against a test image, identify differences, and generate professional, explainable reports.
 
 <p align="center">
@@ -84,7 +82,3 @@ All results, including the final annotated image, pipeline overview, and detaile
 ## Known Limitations
 
 This project is an educational demonstration and has several limitations compared to a production-grade Automated Optical Inspection (AOI) system.
-
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
