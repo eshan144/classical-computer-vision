@@ -1,5 +1,6 @@
-
 # ReVision
+
+[Project report (PDF)](report.pdf) · [Source code](src/) · [Tests](tests/)
 
 A modular, classical computer-vision toolkit for automated visual inspection and defect detection. ReVision provides a complete, end-to-end pipeline to compare a reference image against a test image, identify differences, and generate professional, explainable reports.
 
